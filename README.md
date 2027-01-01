@@ -233,14 +233,8 @@ failed, and GitHub emails you about it by default.
 
 ## Contributing
 
-Issues and pull requests are welcome. [CLAUDE.md](CLAUDE.md) describes the design and the
-code conventions; it is written for Claude Code but applies to every contributor. Before you
-push, make sure these pass:
-
-```sh
-go vet ./...
-go test ./...
-```
+Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Please report
+security issues privately, as described in [SECURITY.md](SECURITY.md).
 
 ## License
 

@@ -1,0 +1,54 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **Never paste tokens or other secrets**, and remove personal data and the names of
+        private repositories from output and config. For security issues, please use
+        [private vulnerability reporting](https://github.com/fabelhaft-io/forklift/security/advisories/new)
+        instead of a public issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: forklift version
+      description: Output of `forklift version`
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Where does forklift run?
+      description: For example Ubuntu 24.04, macOS 15, Windows 11, or GitHub Actions
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: The command you ran and your config file, with private names removed.
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The relevant lines forklift printed, with secrets and personal data removed.
+      render: text
