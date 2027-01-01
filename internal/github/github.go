@@ -1,7 +1,8 @@
 // Package github talks to the GitHub REST API: it lists the forks of the
-// authenticated user and asks GitHub to merge upstream changes into them.
+// authenticated user and of organizations, and asks GitHub to merge upstream
+// changes into them.
 //
-// forklift needs only two endpoints, so this is a small hand-written client
+// forklift needs only three endpoints, so this is a small hand-written client
 // instead of an SDK dependency. Syncing goes through GitHub's merge-upstream
 // endpoint, the same one behind the "Sync fork" button, so forklift never
 // clones a repository and doesn't need git on the machine.
@@ -32,8 +33,8 @@ type Client struct {
 	Token string
 }
 
-// Fork is a fork owned by the authenticated user, with the fields forklift
-// uses.
+// Fork is a fork owned by the authenticated user or an organization, with the
+// fields forklift uses.
 type Fork struct {
 	// FullName is "owner/name".
 	FullName      string `json:"full_name"`

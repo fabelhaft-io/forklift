@@ -13,7 +13,7 @@ import (
 
 const fakeToken = "fake-secret-token"
 
-// fakeGitHub serves the two endpoints forklift uses and records which forks
+// fakeGitHub serves the three endpoints forklift uses and records which forks
 // were synced, so the whole command can be tested without the real GitHub.
 type fakeGitHub struct {
 	mutex  sync.Mutex
